@@ -1,0 +1,3751 @@
+{
+ "obra_superpowers/skills/using-superpowers/SKILL.md": {
+  "bytes": 3192
+ },
+ "obra_superpowers/skills/using-superpowers/references/hermes-tools.md": {
+  "bytes": 1968,
+  "hits": {
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "obra_superpowers/skills/using-superpowers/references/antigravity-tools.md": {
+  "bytes": 1495
+ },
+ "obra_superpowers/skills/using-superpowers/references/codex-tools.md": {
+  "bytes": 5065
+ },
+ "obra_superpowers/skills/using-superpowers/references/gemini-tools.md": {
+  "bytes": 4515
+ },
+ "obra_superpowers/skills/using-superpowers/references/muse-tools.md": {
+  "bytes": 1910
+ },
+ "obra_superpowers/skills/using-superpowers/references/pi-tools.md": {
+  "bytes": 1242
+ },
+ "obra_superpowers/skills/using-superpowers/references/claude-code-tools.md": {
+  "bytes": 1499
+ },
+ "obra_superpowers/skills/subagent-driven-development/implementer-prompt.md": {
+  "bytes": 6491
+ },
+ "obra_superpowers/skills/subagent-driven-development/SKILL.md": {
+  "bytes": 19980
+ },
+ "obra_superpowers/skills/subagent-driven-development/task-reviewer-prompt.md": {
+  "bytes": 9175
+ },
+ "obra_superpowers/skills/subagent-driven-development/re-review-prompt.md": {
+  "bytes": 4833
+ },
+ "obra_superpowers/skills/subagent-driven-development/references/batching.md": {
+  "bytes": 583
+ },
+ "obra_superpowers/skills/subagent-driven-development/references/preflight.md": {
+  "bytes": 1353
+ },
+ "obra_superpowers/skills/subagent-driven-development/references/fix-loop.md": {
+  "bytes": 4314
+ },
+ "obra_superpowers/skills/subagent-driven-development/references/final-review.md": {
+  "bytes": 3198
+ },
+ "obra_superpowers/skills/subagent-driven-development/references/handling-reports.md": {
+  "bytes": 1062
+ },
+ "obra_superpowers/skills/subagent-driven-development/references/resuming.md": {
+  "bytes": 614
+ },
+ "obra_superpowers/skills/subagent-driven-development/references/cannot-verify.md": {
+  "bytes": 513
+ },
+ "obra_superpowers/skills/subagent-driven-development/references/branch-guard.md": {
+  "bytes": 967
+ },
+ "obra_superpowers/skills/subagent-driven-development/scripts/task-brief": {
+  "bytes": 11198
+ },
+ "obra_superpowers/skills/subagent-driven-development/scripts/sdd-workspace": {
+  "bytes": 8634,
+  "hits": {
+   "persist": [
+    "PATH="
+   ]
+  }
+ },
+ "obra_superpowers/skills/subagent-driven-development/scripts/review-package": {
+  "bytes": 2620
+ },
+ "obra_superpowers/skills/subagent-driven-development/scripts/sdd-repo": {
+  "bytes": 2356
+ },
+ "obra_superpowers/skills/brainstorming/SKILL.md": {
+  "bytes": 17707
+ },
+ "obra_superpowers/skills/brainstorming/builder-check-prompt.md": {
+  "bytes": 881
+ },
+ "obra_superpowers/skills/brainstorming/visual-companion.md": {
+  "bytes": 14188,
+  "hits": {
+   "net": [
+    "WebSocket"
+   ]
+  },
+  "hosts": [
+   "host:port",
+   "localhost:52341"
+  ]
+ },
+ "obra_superpowers/skills/brainstorming/scripts/frame-template.html": {
+  "bytes": 8379
+ },
+ "obra_superpowers/skills/brainstorming/scripts/stop-server.sh": {
+  "bytes": 3263
+ },
+ "obra_superpowers/skills/brainstorming/scripts/start-server.sh": {
+  "bytes": 8124,
+  "hits": {
+   "persist": [
+    "PATH="
+   ]
+  }
+ },
+ "obra_superpowers/skills/brainstorming/scripts/server.cjs": {
+  "bytes": 25699,
+  "hits": {
+   "net": [
+    "WebSocket",
+    "socket.",
+    "websocket"
+   ],
+   "exec": [
+    "child_process",
+    "exec(",
+    "execFile"
+   ],
+   "secrets": [
+    "process.env.BRAINSTORM_TOKEN"
+   ],
+   "telemetry": [
+    "TELEMETRY"
+   ],
+   "persist": [
+    "Path="
+   ]
+  },
+  "hosts": [
+   "github.com",
+   "primeradiant.com"
+  ]
+ },
+ "obra_superpowers/skills/brainstorming/scripts/helper.js": {
+  "bytes": 7020,
+  "hits": {
+   "net": [
+    "WebSocket",
+    "websocket"
+   ]
+  }
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/SKILL.md": {
+  "bytes": 6958
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/references/session-discovery.md": {
+  "bytes": 1859,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  }
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/references/redaction-policy.md": {
+  "bytes": 2525
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/references/context-safety.md": {
+  "bytes": 1285
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/references/github-issues.md": {
+  "bytes": 5109,
+  "hits": {
+   "net": [
+    "curl "
+   ]
+  },
+  "hosts": [
+   "api.github.com",
+   "github.com"
+  ]
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/templates/case.md": {
+  "bytes": 2983
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/templates/issue.md": {
+  "bytes": 2734
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/templates/bundle-README.md": {
+  "bytes": 3672
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/templates/report.md": {
+  "bytes": 2359
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/quality-evidence.md": {
+  "bytes": 1476
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/request-conflicts.md": {
+  "bytes": 1011
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/skill-timeline.md": {
+  "bytes": 1646
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/stumbles.md": {
+  "bytes": 1330
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/analyst-common.md": {
+  "bytes": 2032
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/scrub.md": {
+  "bytes": 1684
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/repeated-work.md": {
+  "bytes": 1469
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/similar-session.md": {
+  "bytes": 2070
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/plan-adherence.md": {
+  "bytes": 1637
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/cost-and-time.md": {
+  "bytes": 1640
+ },
+ "obra_superpowers/skills/diagnosing-superpowers/prompts/scrub-audit.md": {
+  "bytes": 1602
+ },
+ "obra_superpowers/skills/writing-plans/SKILL.md": {
+  "bytes": 10307
+ },
+ "obra_superpowers/skills/executing-plans/SKILL.md": {
+  "bytes": 19928
+ },
+ "obra_superpowers/skills/executing-plans/scripts/task-done": {
+  "bytes": 2222
+ },
+ "obra_superpowers/skills/executing-plans/scripts/task-start": {
+  "bytes": 1352
+ },
+ "obra_superpowers/skills/receiving-code-review/SKILL.md": {
+  "bytes": 6203
+ },
+ "obra_superpowers/skills/requesting-code-review/SKILL.md": {
+  "bytes": 2522
+ },
+ "obra_superpowers/skills/requesting-code-review/code-reviewer.md": {
+  "bytes": 6449
+ },
+ "obra_superpowers/skills/writing-skills/render-graphs.js": {
+  "bytes": 5096,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "execFile"
+   ]
+  }
+ },
+ "obra_superpowers/skills/writing-skills/SKILL.md": {
+  "bytes": 16760,
+  "hosts": [
+   "agentskills.io"
+  ]
+ },
+ "obra_superpowers/skills/writing-skills/references/CLAUDE_MD_TESTING.md": {
+  "bytes": 5423
+ },
+ "obra_superpowers/skills/writing-skills/references/testing-skills-with-subagents.md": {
+  "bytes": 12620
+ },
+ "obra_superpowers/skills/writing-skills/references/graphviz-conventions.dot": {
+  "bytes": 5970
+ },
+ "obra_superpowers/skills/writing-skills/references/persuasion-principles.md": {
+  "bytes": 5901,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "obra_superpowers/skills/writing-skills/references/bulletproofing.md": {
+  "bytes": 2624
+ },
+ "obra_superpowers/skills/writing-skills/references/anthropic-best-practices.md": {
+  "bytes": 46197,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ],
+   "persist": [
+    "path="
+   ]
+  },
+  "hosts": [
+   "code.claude.com",
+   "mintcdn.com",
+   "platform.claude.com"
+  ]
+ },
+ "obra_superpowers/skills/writing-skills/references/flowcharts.md": {
+  "bytes": 1262
+ },
+ "obra_superpowers/skills/writing-skills/references/discovery.md": {
+  "bytes": 8549,
+  "hosts": [
+   "agentskills.io"
+  ]
+ },
+ "obra_superpowers/skills/dispatching-parallel-agents/SKILL.md": {
+  "bytes": 6078
+ },
+ "obra_superpowers/skills/verification-before-completion/SKILL.md": {
+  "bytes": 3646
+ },
+ "obra_superpowers/skills/using-git-worktrees/SKILL.md": {
+  "bytes": 8671,
+  "hits": {
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "obra_superpowers/skills/finishing-a-development-branch/SKILL.md": {
+  "bytes": 11376,
+  "hits": {
+   "persist": [
+    "PATH="
+   ]
+  }
+ },
+ "obra_superpowers/skills/test-driven-development/writing-good-tests.md": {
+  "bytes": 8268
+ },
+ "obra_superpowers/skills/test-driven-development/SKILL.md": {
+  "bytes": 9578
+ },
+ "obra_superpowers/skills/systematic-debugging/defense-in-depth.md": {
+  "bytes": 3828
+ },
+ "obra_superpowers/skills/systematic-debugging/condition-based-waiting.md": {
+  "bytes": 3522
+ },
+ "obra_superpowers/skills/systematic-debugging/SKILL.md": {
+  "bytes": 9536,
+  "hits": {
+   "secrets": [
+    "Keychain",
+    "keychain"
+   ]
+  }
+ },
+ "obra_superpowers/skills/systematic-debugging/root-cause-tracing.md": {
+  "bytes": 5321,
+  "hits": {
+   "exec": [
+    "execFile"
+   ]
+  }
+ },
+ "obra_superpowers/skills/systematic-debugging/condition-based-waiting-example.ts": {
+  "bytes": 5054
+ },
+ "obra_superpowers/skills/systematic-debugging/find-polluter.sh": {
+  "bytes": 1986
+ },
+ "obra_superpowers/hooks/session-start": {
+  "bytes": 5838,
+  "hosts": [
+   "github.com"
+  ]
+ },
+ "obra_superpowers/hooks/hooks.json": {
+  "bytes": 424
+ },
+ "obra_superpowers/hooks/run-hook.cmd": {
+  "bytes": 2876
+ },
+ "obra_superpowers/hooks/hooks-cursor.json": {
+  "bytes": 137
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/SKILL.md": {
+  "bytes": 7393
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/agents/impeccable_documenter.toml": {
+  "bytes": 3663
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/agents/impeccable_finish_reviewer.toml": {
+  "bytes": 16602,
+  "long_line": 4296
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/agents/impeccable_asset_producer.toml": {
+  "bytes": 8429
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/agents/openai.yaml": {
+  "bytes": 236
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/agents/impeccable_motion_reviewer.toml": {
+  "bytes": 6483
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/agents/impeccable_manual_edit_applier.toml": {
+  "bytes": 6334
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/live-browser-ignores.js": {
+  "bytes": 10423
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/live-browser-dom.js": {
+  "bytes": 12283
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/impeccable": {
+  "bytes": 32128,
+  "hits": {
+   "net": [
+    "curl ",
+    "wget "
+   ],
+   "destructive": [
+    "rmSync(staged, { recursive"
+   ],
+   "persist": [
+    "PATH=",
+    "hooks.json"
+   ]
+  },
+  "hosts": [
+   "github.com",
+   "impeccable.style",
+   "www.githubstatus.com"
+  ]
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/live-browser.js": {
+  "bytes": 567554,
+  "hits": {
+   "net": [
+    "WebSocket",
+    "fetch("
+   ],
+   "exec": [
+    "exec("
+   ],
+   "obfusc": [
+    "fromCharCode"
+   ],
+   "persist": [
+    "path="
+   ]
+  },
+  "hosts": [
+   "localhost:",
+   "localhost:${PORT}",
+   "localhost:PORT",
+   "www.w3.org"
+  ]
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/live-browser-session.js": {
+  "bytes": 5838
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/command-metadata.json": {
+  "bytes": 8318
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/engine-checksums.txt": {
+  "bytes": 787
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/impeccable.cmd": {
+  "bytes": 31988,
+  "hits": {
+   "net": [
+    "curl "
+   ],
+   "destructive": [
+    "rmSync(st,{recursive"
+   ],
+   "persist": [
+    "Path=",
+    "hooks.json"
+   ]
+  },
+  "hosts": [
+   "github.com",
+   "impeccable.style",
+   "www.githubstatus.com"
+  ]
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/VERSION": {
+  "bytes": 7
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/modern-screenshot.umd.js": {
+  "bytes": 29290,
+  "hits": {
+   "net": [
+    "fetch("
+   ],
+   "exec": [
+    "exec("
+   ],
+   "obfusc": [
+    "atob(",
+    "fromCharCode"
+   ]
+  },
+  "hosts": [
+   "www.w3.org"
+  ],
+  "long_line": 9212
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/data/font-index.json": {
+  "bytes": 1100013
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/scripts/data/font-index-failures.json": {
+  "bytes": 2437
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/new-work-world.md": {
+  "bytes": 20906,
+  "long_line": 6231
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/critique.md": {
+  "bytes": 22151,
+  "hosts": [
+   "localhost:PORT"
+  ]
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/doctor.md": {
+  "bytes": 3870
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/hooks.md": {
+  "bytes": 10382,
+  "hits": {
+   "persist": [
+    "hooks.json",
+    "settings.json"
+   ]
+  }
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/ios.md": {
+  "bytes": 3812
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/live-setup.md": {
+  "bytes": 5921,
+  "hosts": [
+   "localhost:8400"
+  ]
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/new-work-comp.md": {
+  "bytes": 14553,
+  "hits": {
+   "telemetry": [
+    "TELEMETRY"
+   ]
+  },
+  "long_line": 3820
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/quieter.md": {
+  "bytes": 5065
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/routing.md": {
+  "bytes": 3466,
+  "hosts": [
+   "impeccable.style"
+  ]
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/adapt.md": {
+  "bytes": 11375
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/bolder.md": {
+  "bytes": 3555
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/adapt.native.md": {
+  "bytes": 3910
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/mode-read.md": {
+  "bytes": 4396
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/audit.md": {
+  "bytes": 12662
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/optimize.md": {
+  "bytes": 7577
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/typeset.md": {
+  "bytes": 7035
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/distill.md": {
+  "bytes": 5695
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/delight.md": {
+  "bytes": 3716
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/animate.md": {
+  "bytes": 8757
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/init.md": {
+  "bytes": 9087
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/audit.native.md": {
+  "bytes": 9235
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/colorize.md": {
+  "bytes": 4537
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/mode-persuade.md": {
+  "bytes": 3638
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/layout.md": {
+  "bytes": 5161
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/craft.md": {
+  "bytes": 555
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/critique-rubric.md": {
+  "bytes": 19937,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/component-review.md": {
+  "bytes": 8017
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/shape.md": {
+  "bytes": 3684
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/visualize.md": {
+  "bytes": 14086,
+  "long_line": 2615
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/onboard.md": {
+  "bytes": 7966,
+  "hits": {
+   "telemetry": [
+    "Analytics"
+   ]
+  }
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/overdrive.md": {
+  "bytes": 9261
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/region-map.md": {
+  "bytes": 3361
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/craft-floor.md": {
+  "bytes": 4846
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/mode-operate.md": {
+  "bytes": 4716,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  }
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/new-work.md": {
+  "bytes": 22918
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/android.md": {
+  "bytes": 4203
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/polish.md": {
+  "bytes": 5628
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/harden.md": {
+  "bytes": 10748
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/extract.md": {
+  "bytes": 3406
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/operate.md": {
+  "bytes": 4307
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/generate.md": {
+  "bytes": 8205,
+  "hosts": [
+   "127.0.0.1:5173"
+  ]
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/live.md": {
+  "bytes": 23992
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/document.md": {
+  "bytes": 13317,
+  "hosts": [
+   "raw.githubusercontent.com"
+  ]
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/clarify.md": {
+  "bytes": 4590
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/degraded/motion-reviewer.md": {
+  "bytes": 6666
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/degraded/asset-producer.md": {
+  "bytes": 8630
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/degraded/documenter.md": {
+  "bytes": 3834
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/degraded/manual-edit-applier.md": {
+  "bytes": 6547
+ },
+ "pbakaus_impeccable/.agents/skills/impeccable/reference/degraded/finish-reviewer.md": {
+  "bytes": 16751,
+  "long_line": 4296
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/banner-design/SKILL.md": {
+  "bytes": 7071
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/banner-design/references/banner-sizes-and-styles.md": {
+  "bytes": 4993
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/SKILL.md": {
+  "bytes": 7458,
+  "hosts": [
+   "cdn.jsdelivr.net"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/references/component-specs.md": {
+  "bytes": 6914
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/references/states-and-variants.md": {
+  "bytes": 4789
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/references/semantic-tokens.md": {
+  "bytes": 4245
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/references/token-architecture.md": {
+  "bytes": 5365
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/references/tailwind-integration.md": {
+  "bytes": 5633
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/references/component-tokens.md": {
+  "bytes": 4986
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/references/primitive-tokens.md": {
+  "bytes": 4562
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/html-token-validator.py": {
+  "bytes": 13178
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/fetch-background.py": {
+  "bytes": 13152,
+  "hits": {
+   "net": [
+    "urllib"
+   ]
+  },
+  "hosts": [
+   "images.pexels.com",
+   "www.pexels.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/slide-token-validator.py": {
+  "bytes": 973,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/generate-tokens.cjs": {
+  "bytes": 5946
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/generate-slide.py": {
+  "bytes": 28613,
+  "hits": {
+   "telemetry": [
+    "Analytics"
+   ],
+   "persist": [
+    "path="
+   ]
+  },
+  "hosts": [
+   ",",
+   "fonts.googleapis.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/search-slides.py": {
+  "bytes": 9674
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/slide_search_core.py": {
+  "bytes": 14981
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/embed-tokens.cjs": {
+  "bytes": 2726
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/validate-tokens.cjs": {
+  "bytes": 5942
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/tests/test_generate_tokens.py": {
+  "bytes": 2227,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/tests/test_slide_search_domain.py": {
+  "bytes": 822
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/tests/test_utf8_io.py": {
+  "bytes": 2615,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/tests/test_html_token_validator.py": {
+  "bytes": 774
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/scripts/tests/test_validate_tokens.py": {
+  "bytes": 1895,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/templates/design-tokens-starter.json": {
+  "bytes": 7426,
+  "hosts": [
+   "design-tokens.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-backgrounds.csv": {
+  "bytes": 1038
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-layouts.csv": {
+  "bytes": 8760,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-layout-logic.csv": {
+  "bytes": 981
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-charts.csv": {
+  "bytes": 8631
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-color-logic.csv": {
+  "bytes": 877
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-typography.csv": {
+  "bytes": 735
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-strategies.csv": {
+  "bytes": 8232
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design-system/data/slide-copy.csv": {
+  "bytes": 6427
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/SKILL.md": {
+  "bytes": 3926
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/brand-guideline-template.md": {
+  "bytes": 3572
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/color-palette-management.md": {
+  "bytes": 4404,
+  "hosts": [
+   "colorhunt.co",
+   "coolors.co",
+   "tailwindcss.com",
+   "webaim.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/typography-specifications.md": {
+  "bytes": 5060,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/asset-organization.md": {
+  "bytes": 5110
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/consistency-checklist.md": {
+  "bytes": 1926
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/voice-framework.md": {
+  "bytes": 1997
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/update.md": {
+  "bytes": 3842
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/approval-checklist.md": {
+  "bytes": 4284
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/logo-usage-rules.md": {
+  "bytes": 5464
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/messaging-framework.md": {
+  "bytes": 1763
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/references/visual-identity.md": {
+  "bytes": 1884
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/scripts/sync-brand-to-tokens.cjs": {
+  "bytes": 15233,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/scripts/inject-brand-context.cjs": {
+  "bytes": 9677
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/scripts/validate-asset.cjs": {
+  "bytes": 13278
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/scripts/extract-colors.cjs": {
+  "bytes": 9182,
+  "hits": {
+   "exec": [
+    "exec("
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/scripts/tests/test_validate_asset.py": {
+  "bytes": 3698,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ],
+   "obfusc": [
+    "\\x00\\x00\\x00",
+    "\\x00\\x00\\x01",
+    "\\x00\\x01\\x00",
+    "\\x00\\x01\\x01",
+    "\\x01\\x11\\x00",
+    "\\x08\\x02\\x00"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/scripts/tests/test_sync_brand_to_tokens.py": {
+  "bytes": 14370,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  },
+  "hosts": [
+   "example.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/brand/templates/brand-guidelines-starter.md": {
+  "bytes": 7076,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/SKILL.md": {
+  "bytes": 14850,
+  "hosts": [
+   "aistudio.google.com",
+   "api.muapi.ai",
+   "api.uberllm.dev",
+   "muapi.ai",
+   "uberllm.dev"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/logo-prompt-engineering.md": {
+  "bytes": 4314
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/logo-design.md": {
+  "bytes": 4927,
+  "hosts": [
+   "api.muapi.ai",
+   "api.uberllm.dev",
+   "muapi.ai",
+   "uberllm.dev"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/logo-style-guide.md": {
+  "bytes": 3435
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/slides-html-template.md": {
+  "bytes": 9004,
+  "hosts": [
+   "cdn.jsdelivr.net",
+   "images.pexels.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/logo-color-psychology.md": {
+  "bytes": 3341
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/social-photos-design.md": {
+  "bytes": 11294,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/cip-design.md": {
+  "bytes": 4385
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/cip-prompt-engineering.md": {
+  "bytes": 2493
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/icon-design.md": {
+  "bytes": 4151,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/design-routing.md": {
+  "bytes": 5778
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/slides-layout-patterns.md": {
+  "bytes": 3667
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/cip-deliverable-guide.md": {
+  "bytes": 1735
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/cip-style-guide.md": {
+  "bytes": 2357
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/slides-strategies.md": {
+  "bytes": 2691
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/slides-copywriting-formulas.md": {
+  "bytes": 2580
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/slides.md": {
+  "bytes": 1742
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/banner-sizes-and-styles.md": {
+  "bytes": 4993
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/references/slides-create.md": {
+  "bytes": 153
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/logo/search.py": {
+  "bytes": 4745
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/logo/core.py": {
+  "bytes": 6023
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/logo/generate.py": {
+  "bytes": 33114,
+  "hits": {
+   "net": [
+    "urllib"
+   ],
+   "obfusc": [
+    "\\xff\\xd8\\xff",
+    "b64decode"
+   ],
+   "persist": [
+    "path="
+   ]
+  },
+  "hosts": [
+   "api.atlascloud.ai",
+   "api.muapi.ai",
+   "api.uberllm.dev"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/logo/tests/test_logo_stdout_encoding.py": {
+  "bytes": 1682,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/logo/tests/test_generate.py": {
+  "bytes": 19153,
+  "hits": {
+   "obfusc": [
+    "\\xff\\xd8\\xff"
+   ],
+   "persist": [
+    "path="
+   ]
+  },
+  "hosts": [
+   "127.0.0.1",
+   "api.muapi.ai",
+   "assets.local",
+   "media.example.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/cip/search.py": {
+  "bytes": 4988
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/cip/core.py": {
+  "bytes": 8062
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/cip/render-html.py": {
+  "bytes": 14406,
+  "hits": {
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/cip/generate.py": {
+  "bytes": 21132,
+  "hits": {
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/tests/test_icon_generate.py": {
+  "bytes": 7024,
+  "hits": {
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/tests/test_cip_generate.py": {
+  "bytes": 4996,
+  "hits": {
+   "obfusc": [
+    "\\xff\\xd8\\xff"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/tests/test_env_file_encoding.py": {
+  "bytes": 2697,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ],
+   "obfusc": [
+    "\\xe2\\x80\\x9d",
+    "\\xe5\\x83\\x8f"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/tests/test_cip_stdout_encoding.py": {
+  "bytes": 2679,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ],
+   "obfusc": [
+    "b64decode"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/scripts/icon/generate.py": {
+  "bytes": 19035,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ],
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/data/logo/industries.csv": {
+  "bytes": 13274
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/data/logo/styles.csv": {
+  "bytes": 13678
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/data/logo/colors.csv": {
+  "bytes": 10674
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/data/cip/industries.csv": {
+  "bytes": 4935
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/data/cip/mockup-contexts.csv": {
+  "bytes": 5205
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/data/cip/styles.csv": {
+  "bytes": 5967
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/data/cip/deliverables.csv": {
+  "bytes": 13385
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/design/data/icon/styles.csv": {
+  "bytes": 2250
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/slides/SKILL.md": {
+  "bytes": 1720
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/slides/references/copywriting-formulas.md": {
+  "bytes": 2580
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/slides/references/layout-patterns.md": {
+  "bytes": 3667
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/slides/references/slide-strategies.md": {
+  "bytes": 2691
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/slides/references/html-template.md": {
+  "bytes": 9004,
+  "hosts": [
+   "cdn.jsdelivr.net",
+   "images.pexels.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/slides/references/create.md": {
+  "bytes": 153
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/SKILL.md": {
+  "bytes": 18653,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/references/quick-reference.md": {
+  "bytes": 27960
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/references/pro-rules.md": {
+  "bytes": 11250
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/preview.py": {
+  "bytes": 20602,
+  "hosts": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/search.py": {
+  "bytes": 16607
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/core.py": {
+  "bytes": 52301,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/validate_data.py": {
+  "bytes": 52683,
+  "hits": {
+   "net": [
+    "urllib"
+   ],
+   "secrets": [
+    "credentials"
+   ]
+  },
+  "hosts": [
+   "fonts.google.com",
+   "fonts\\.googleapis\\.com",
+   "github.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/reasoning_contract.py": {
+  "bytes": 5824,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/design_system.py": {
+  "bytes": 95953,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  },
+  "hosts": [
+   "design-tokens.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py": {
+  "bytes": 16823,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ],
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_map_product_types.py": {
+  "bytes": 2198,
+  "hits": {
+   "telemetry": [
+    "Analytics",
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_ime_composition.py": {
+  "bytes": 4702,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ],
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py": {
+  "bytes": 8430
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py": {
+  "bytes": 8288,
+  "hits": {
+   "net": [
+    "fetch(",
+    "urllib"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_stack.py": {
+  "bytes": 2261,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py": {
+  "bytes": 19466,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  },
+  "hosts": [
+   "example.com",
+   "fonts.google.com",
+   "fonts.google.com:444",
+   "fonts.gstatic.com",
+   "github.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py": {
+  "bytes": 5874
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py": {
+  "bytes": 11813,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_map_guidance.py": {
+  "bytes": 3926,
+  "hits": {
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_ambient_motion.py": {
+  "bytes": 5234,
+  "hits": {
+   "telemetry": [
+    "amplitude"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py": {
+  "bytes": 17695,
+  "hits": {
+   "exec": [
+    "Popen",
+    "subprocess"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_density.py": {
+  "bytes": 4609,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py": {
+  "bytes": 19513,
+  "hosts": [
+   "evil.example",
+   "fonts.googleapis.com",
+   "github.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py": {
+  "bytes": 4305
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py": {
+  "bytes": 13259,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  },
+  "hosts": [
+   "design-tokens.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_form_error_handling.py": {
+  "bytes": 4045,
+  "hits": {
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_cjk_search_aliases.py": {
+  "bytes": 2644,
+  "hits": {
+   "telemetry": [
+    "Analytics",
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py": {
+  "bytes": 2947
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py": {
+  "bytes": 16326
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_core_data_quality.py": {
+  "bytes": 8954,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_ansi_display_width.py": {
+  "bytes": 3536
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py": {
+  "bytes": 8375,
+  "hits": {
+   "net": [
+    "urllib"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_chinese_script_locale.py": {
+  "bytes": 4515,
+  "hits": {
+   "telemetry": [
+    "Analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_search_cli_options.py": {
+  "bytes": 6468,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ],
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py": {
+  "bytes": 7425
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/test_detect_page_type.py": {
+  "bytes": 828
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json": {
+  "bytes": 89426
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json": {
+  "bytes": 6103
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json": {
+  "bytes": 57756,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv": {
+  "bytes": 480,
+  "hosts": [
+   "fonts.google.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-package.json": {
+  "bytes": 370
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-overrides.json": {
+  "bytes": 97
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-metadata.json": {
+  "bytes": 328
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-catalog.json": {
+  "bytes": 1772
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-core.json": {
+  "bytes": 571
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-exports.json": {
+  "bytes": 87
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-package.json": {
+  "bytes": 81
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-api.json": {
+  "bytes": 1079,
+  "hosts": [
+   "fonts.gstatic.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv": {
+  "bytes": 495
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/motion.csv": {
+  "bytes": 22306,
+  "hits": {
+   "telemetry": [
+    "amplitude"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/ui-reasoning.csv": {
+  "bytes": 78979,
+  "hits": {
+   "secrets": [
+    "Credentials",
+    "credentials"
+   ],
+   "telemetry": [
+    "Analytics",
+    "Telemetry",
+    "telemetry"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/react-performance.csv": {
+  "bytes": 15080,
+  "hits": {
+   "net": [
+    "fetch("
+   ],
+   "telemetry": [
+    "Analytics",
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/typography.csv": {
+  "bytes": 49997,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  },
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/google-font-licenses.json": {
+  "bytes": 433127,
+  "hosts": [
+   "fonts.google.com",
+   "github.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/app-interface.csv": {
+  "bytes": 11046,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/catalog-summary.json": {
+  "bytes": 2392
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/google-fonts.csv": {
+  "bytes": 747241,
+  "hosts": [
+   "fonts.google.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/phosphor-icons-upstream.json": {
+  "bytes": 823933,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  },
+  "hosts": [
+   "github.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/styles.csv": {
+  "bytes": 152958,
+  "hits": {
+   "net": [
+    "WebSocket"
+   ],
+   "secrets": [
+    "credentials"
+   ],
+   "telemetry": [
+    "Analytics",
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/icons.csv": {
+  "bytes": 57945,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/charts.csv": {
+  "bytes": 23682
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/colors.csv": {
+  "bytes": 38488,
+  "hits": {
+   "secrets": [
+    "Credentials"
+   ],
+   "telemetry": [
+    "Analytics"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/data-provenance.json": {
+  "bytes": 47776,
+  "hosts": [
+   "baymard.com",
+   "carbondesignsystem.com",
+   "cheatsheetseries.owasp.org",
+   "design-system.service.gov.uk",
+   "designsystem.ontario.ca",
+   "developer.android.com",
+   "developer.apple.com",
+   "developers.google.com",
+   "docs.mapbox.com",
+   "earthobservatory.nasa.gov",
+   "fluent2.microsoft.design",
+   "github.com",
+   "gsap.com",
+   "leafletjs.com",
+   "m3.material.io"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/landing.csv": {
+  "bytes": 25449,
+  "hits": {
+   "telemetry": [
+    "analytics",
+    "telemetry"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/products.csv": {
+  "bytes": 78382,
+  "hits": {
+   "secrets": [
+    "Credentials",
+    "credentials",
+    "keychain"
+   ],
+   "telemetry": [
+    "Analytics",
+    "Telemetry",
+    "analytics",
+    "telemetry"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/ux-guidelines.csv": {
+  "bytes": 41929
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/angular.csv": {
+  "bytes": 19863,
+  "hosts": [
+   "angular.dev",
+   "api.example.com",
+   "github.com",
+   "material.angular.io",
+   "ngrx.io",
+   "tailwindcss.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/html-tailwind.csv": {
+  "bytes": 16551,
+  "hosts": [
+   "tailwindcss.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/svelte.csv": {
+  "bytes": 15078,
+  "hits": {
+   "net": [
+    "fetch("
+   ]
+  },
+  "hosts": [
+   "kit.svelte.dev",
+   "svelte.dev"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/nuxtjs.csv": {
+  "bytes": 23014,
+  "hits": {
+   "net": [
+    "fetch("
+   ],
+   "secrets": [
+    "process.env.API_SECRET"
+   ],
+   "telemetry": [
+    "analytics"
+   ]
+  },
+  "hosts": [
+   "api.example.com",
+   "api.example.com,High,https:",
+   "nuxt.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/javafx.csv": {
+  "bytes": 33577,
+  "hosts": [
+   "controlsfx.github.io",
+   "docs.oracle.com",
+   "github.com",
+   "javafx.com",
+   "kordamp.org",
+   "localhost:8080",
+   "mkpaz.github.io",
+   "openjfx.io",
+   "www.w3.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/uno.csv": {
+  "bytes": 30091,
+  "hosts": [
+   "learn.microsoft.com",
+   "platform.uno"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/react-native.csv": {
+  "bytes": 14049,
+  "hosts": [
+   "callstack.github.io",
+   "docs.expo.dev",
+   "docs.swmansion.com",
+   "react.dev",
+   "reactnative.dev",
+   "reactnavigation.org",
+   "wix.github.io"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/threejs.csv": {
+  "bytes": 46769,
+  "hosts": [
+   "cdn.jsdelivr.net",
+   "cdnjs.cloudflare.com",
+   "developer.mozilla.org",
+   "gsap.com",
+   "threejs.org",
+   "www.npmjs.com",
+   "www.w3.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/pyside6-qss.csv": {
+  "bytes": 32178,
+  "hosts": [
+   "doc.qt.io",
+   "qfluentwidgets.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/astro.csv": {
+  "bytes": 14591,
+  "hits": {
+   "net": [
+    "fetch("
+   ]
+  },
+  "hosts": [
+   "docs.astro.build",
+   "example.com,http:"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/nuxt-ui.csv": {
+  "bytes": 32292,
+  "hosts": [
+   "...",
+   "example.com",
+   "ui.nuxt.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/vue.csv": {
+  "bytes": 12813,
+  "hosts": [
+   "nuxt.com",
+   "pinia.vuejs.org",
+   "router.vuejs.org",
+   "test-utils.vuejs.org",
+   "vuejs.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/uwp.csv": {
+  "bytes": 24692,
+  "hosts": [
+   "accessibilityinsights.io",
+   "github.com",
+   "learn.microsoft.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/wpf.csv": {
+  "bytes": 24158,
+  "hits": {
+   "persist": [
+    "Path="
+   ]
+  },
+  "hosts": [
+   "learn.microsoft.com",
+   "schemas.microsoft.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/laravel.csv": {
+  "bytes": 20163,
+  "hits": {
+   "net": [
+    "Axios",
+    "axios",
+    "fetch("
+   ],
+   "telemetry": [
+    "analytics"
+   ]
+  },
+  "hosts": [
+   "inertiajs.com",
+   "laravel.com",
+   "livewire.laravel.com",
+   "tailwindcss.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/winui.csv": {
+  "bytes": 27890,
+  "hosts": [
+   "accessibilityinsights.io",
+   "github.com",
+   "learn.microsoft.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/jetpack-compose.csv": {
+  "bytes": 12315,
+  "hosts": [
+   "developer.android.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/react.csv": {
+  "bytes": 21166,
+  "hits": {
+   "net": [
+    "fetch("
+   ]
+  },
+  "hosts": [
+   "react.dev",
+   "testing-library.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/shadcn.csv": {
+  "bytes": 23184,
+  "hosts": [
+   "ui.shadcn.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/swiftui.csv": {
+  "bytes": 15323,
+  "hosts": [
+   "developer.apple.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/nextjs.csv": {
+  "bytes": 18687,
+  "hits": {
+   "net": [
+    "fetch("
+   ]
+  },
+  "hosts": [
+   "nextjs.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/flutter.csv": {
+  "bytes": 14192,
+  "hosts": [
+   "api.flutter.dev",
+   "docs.flutter.dev",
+   "pub.dev",
+   "riverpod.dev"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/stacks/avalonia.csv": {
+  "bytes": 27327,
+  "hits": {
+   "persist": [
+    "Path="
+   ]
+  },
+  "hosts": [
+   "docs.avaloniaui.net",
+   "github.com",
+   "schemas.microsoft.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/SKILL.md": {
+  "bytes": 10945,
+  "hits": {
+   "telemetry": [
+    "Analytics"
+   ]
+  },
+  "hosts": [
+   "headlessui.com",
+   "radix-ui.com",
+   "tailwindcss.com",
+   "tailwindui.com",
+   "ui.shadcn.com",
+   "v0.dev"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/LICENSE.txt": {
+  "bytes": 11357,
+  "hosts": [
+   "www.apache.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Bold.ttf": {
+  "bytes": 161000,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/JetBrainsMono-Bold.ttf": {
+  "bytes": 114828,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/RedHatMono-OFL.txt": {
+  "bytes": 4394,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-Regular.ttf": {
+  "bytes": 106696,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-Regular.ttf": {
+  "bytes": 90920,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BigShoulders-Bold.ttf": {
+  "bytes": 94528,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Tektur-Medium.ttf": {
+  "bytes": 76248,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Outfit-OFL.txt": {
+  "bytes": 4389,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Regular.ttf": {
+  "bytes": 160380,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/GeistMono-Bold.ttf": {
+  "bytes": 78304,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/YoungSerif-OFL.txt": {
+  "bytes": 4398,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Gloock-Regular.ttf": {
+  "bytes": 95156,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/WorkSans-Italic.ttf": {
+  "bytes": 174280,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Italic.ttf": {
+  "bytes": 170004,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Lora-Bold.ttf": {
+  "bytes": 133828,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/WorkSans-Regular.ttf": {
+  "bytes": 188916,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-Bold.ttf": {
+  "bytes": 90952,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/NationalPark-Bold.ttf": {
+  "bytes": 79208,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Lora-OFL.txt": {
+  "bytes": 4423,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/SmoochSans-OFL.txt": {
+  "bytes": 4396,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/RedHatMono-Bold.ttf": {
+  "bytes": 34420,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Lora-Italic.ttf": {
+  "bytes": 139328,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/ArsenalSC-OFL.txt": {
+  "bytes": 4373,
+  "hosts": [
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Tektur-Regular.ttf": {
+  "bytes": 75604,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/ArsenalSC-Regular.ttf": {
+  "bytes": 165848,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Jura-Light.ttf": {
+  "bytes": 154308,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/NationalPark-OFL.txt": {
+  "bytes": 4399,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Lora-Regular.ttf": {
+  "bytes": 133888,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/DMMono-Regular.ttf": {
+  "bytes": 48852,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/SmoochSans-Medium.ttf": {
+  "bytes": 59704,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Outfit-Regular.ttf": {
+  "bytes": 54912,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/NothingYouCouldDo-Regular.ttf": {
+  "bytes": 32020,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexMono-OFL.txt": {
+  "bytes": 4363,
+  "hosts": [
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BigShoulders-Regular.ttf": {
+  "bytes": 94396,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexMono-Regular.ttf": {
+  "bytes": 133796,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSerif-Italic.ttf": {
+  "bytes": 70868,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/LibreBaskerville-Regular.ttf": {
+  "bytes": 147584,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Outfit-Bold.ttf": {
+  "bytes": 55392,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/WorkSans-BoldItalic.ttf": {
+  "bytes": 175772,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/JetBrainsMono-OFL.txt": {
+  "bytes": 4399,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Boldonse-Regular.ttf": {
+  "bytes": 77168,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Lora-BoldItalic.ttf": {
+  "bytes": 140332,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/PixelifySans-OFL.txt": {
+  "bytes": 4395,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Silkscreen-OFL.txt": {
+  "bytes": 4394,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-BoldItalic.ttf": {
+  "bytes": 169840,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-Italic.ttf": {
+  "bytes": 69900,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/JetBrainsMono-Regular.ttf": {
+  "bytes": 114904,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-Bold.ttf": {
+  "bytes": 107352,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Jura-Medium.ttf": {
+  "bytes": 154488,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Silkscreen-Regular.ttf": {
+  "bytes": 31960,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/WorkSans-Bold.ttf": {
+  "bytes": 191304,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/LibreBaskerville-OFL.txt": {
+  "bytes": 4449,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-OFL.txt": {
+  "bytes": 4394,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/NothingYouCouldDo-OFL.txt": {
+  "bytes": 4363,
+  "hosts": [
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/GeistMono-OFL.txt": {
+  "bytes": 4388,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Tektur-OFL.txt": {
+  "bytes": 4385,
+  "hosts": [
+   "openfontlicense.org",
+   "www.github.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/PoiretOne-Regular.ttf": {
+  "bytes": 45244,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/NationalPark-Regular.ttf": {
+  "bytes": 76424,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/RedHatMono-Regular.ttf": {
+  "bytes": 34488,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-Regular.ttf": {
+  "bytes": 68028,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/PixelifySans-Medium.ttf": {
+  "bytes": 51072,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Italiana-OFL.txt": {
+  "bytes": 4394,
+  "hosts": [
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Italiana-Regular.ttf": {
+  "bytes": 27184,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/DMMono-OFL.txt": {
+  "bytes": 4392,
+  "hosts": [
+   "openfontlicense.org",
+   "www.github.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Boldonse-OFL.txt": {
+  "bytes": 4390,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/EricaOne-Regular.ttf": {
+  "bytes": 24872,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-Bold.ttf": {
+  "bytes": 68084,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-OFL.txt": {
+  "bytes": 4403,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-OFL.txt": {
+  "bytes": 4403,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/YoungSerif-Regular.ttf": {
+  "bytes": 105136,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-BoldItalic.ttf": {
+  "bytes": 70004,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/GeistMono-Regular.ttf": {
+  "bytes": 78232,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/PoiretOne-OFL.txt": {
+  "bytes": 4366,
+  "hosts": [
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-Italic.ttf": {
+  "bytes": 108828,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/InstrumentSerif-Regular.ttf": {
+  "bytes": 69312,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/BigShoulders-OFL.txt": {
+  "bytes": 4397,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/WorkSans-OFL.txt": {
+  "bytes": 4397,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Jura-OFL.txt": {
+  "bytes": 4380,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/Gloock-OFL.txt": {
+  "bytes": 4381,
+  "hosts": [
+   "github.com",
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/EricaOne-OFL.txt": {
+  "bytes": 4410,
+  "hosts": [
+   "openfontlicense.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/canvas-fonts/IBMPlexMono-Bold.ttf": {
+  "bytes": 136008,
+  "binary": ".ttf"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/references/shadcn-accessibility.md": {
+  "bytes": 9976
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/references/tailwind-responsive.md": {
+  "bytes": 8270
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/references/shadcn-components.md": {
+  "bytes": 11155,
+  "hosts": [
+   "github.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/references/tailwind-customization.md": {
+  "bytes": 10171
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/references/canvas-design-system.md": {
+  "bytes": 7888
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/references/shadcn-theming.md": {
+  "bytes": 8672,
+  "hosts": [
+   "ui.shadcn.com"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/references/tailwind-utilities.md": {
+  "bytes": 9980
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/.coverage": {
+  "bytes": 53248,
+  "binary": "undecodable"
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/requirements.txt": {
+  "bytes": 444,
+  "hosts": [
+   "nodejs.org"
+  ]
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/shadcn_add.py": {
+  "bytes": 10988,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/tailwind_config_gen.py": {
+  "bytes": 15784,
+  "hits": {
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/tests/test_shadcn_add.py": {
+  "bytes": 14015,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/tests/requirements.txt": {
+  "bytes": 52
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py": {
+  "bytes": 20031,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ],
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "nextlevelbuilder_ui-ux-pro-max-skill/.claude/skills/ui-styling/scripts/tests/coverage-ui.json": {
+  "bytes": 35121
+ },
+ "heydamir_unslop/skills/unslop/SKILL.md": {
+  "bytes": 32353,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  },
+  "hosts": [
+   "heydamir.design",
+   "x.com"
+  ]
+ },
+ "heydamir_unslop/skills/unslop/references/rtl.md": {
+  "bytes": 10823,
+  "hosts": [
+   "x.com"
+  ]
+ },
+ "heydamir_unslop/skills/unslop/references/tokens.md": {
+  "bytes": 6782,
+  "hosts": [
+   "x.com"
+  ]
+ },
+ "heydamir_unslop/skills/unslop/references/visuals.md": {
+  "bytes": 8306,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  },
+  "hosts": [
+   "x.com"
+  ]
+ },
+ "heydamir_unslop/skills/unslop/references/signs.md": {
+  "bytes": 8711,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  },
+  "hosts": [
+   "x.com"
+  ]
+ },
+ "heydamir_unslop/skills/unslop/references/cjk.md": {
+  "bytes": 2822,
+  "hosts": [
+   "x.com"
+  ]
+ },
+ "heydamir_unslop/skills/unslop/references/refs.md": {
+  "bytes": 2458,
+  "hosts": [
+   "x.com"
+  ]
+ },
+ "heydamir_unslop/skills/unslop/references/effects.md": {
+  "bytes": 4864,
+  "hosts": [
+   "x.com"
+  ]
+ },
+ "heydamir_unslop/skills/unslop/references/refs/meadow-3d.webp": {
+  "bytes": 286608,
+  "binary": ".webp"
+ },
+ "heydamir_unslop/skills/unslop/references/refs/story-dashboard-frames.webp": {
+  "bytes": 187334,
+  "binary": ".webp"
+ },
+ "heydamir_unslop/skills/unslop/references/refs/unslop-hero-after.webp": {
+  "bytes": 223664,
+  "binary": ".webp"
+ },
+ "heydamir_unslop/skills/unslop/references/refs/beacon-engraving.webp": {
+  "bytes": 569124,
+  "binary": ".webp"
+ },
+ "heydamir_unslop/skills/unslop/references/refs/unslop-dashboard-after.webp": {
+  "bytes": 74724,
+  "binary": ".webp"
+ },
+ "heydamir_unslop/skills/unslop/agents/openai.yaml": {
+  "bytes": 196
+ },
+ "heydamir_unslop/skills/unslop/scripts/story.mjs": {
+  "bytes": 25547,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "execFile"
+   ],
+   "destructive": [
+    "rmSync(frames, { recursive"
+   ]
+  },
+  "hosts": [
+   "127.0.0.1:${server.address("
+  ]
+ },
+ "heydamir_unslop/skills/unslop/scripts/story-path.mjs": {
+  "bytes": 2405,
+  "hosts": [
+   "local"
+  ]
+ },
+ "heydamir_unslop/skills/unslop/scripts/snapshot.mjs": {
+  "bytes": 10118,
+  "hits": {
+   "net": [
+    "fetch("
+   ],
+   "exec": [
+    "exec("
+   ]
+  },
+  "hosts": [
+   "example.com"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/README.md": {
+  "bytes": 4287,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "mattpocock_skills/skills/engineering/implement-spec/SKILL.md": {
+  "bytes": 2985
+ },
+ "mattpocock_skills/skills/engineering/implement-spec/agents/openai.yaml": {
+  "bytes": 168
+ },
+ "mattpocock_skills/skills/engineering/wizard/template.sh": {
+  "bytes": 9558,
+  "hosts": [
+   "dashboard.stripe.com"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/wizard/SKILL.md": {
+  "bytes": 4123,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "mattpocock_skills/skills/engineering/wizard/agents/openai.yaml": {
+  "bytes": 96
+ },
+ "mattpocock_skills/skills/engineering/ask-matt/SKILL.md": {
+  "bytes": 12623,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  },
+  "hosts": [
+   "www.aihero.dev"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/ask-matt/PHASE-BOUNDARIES.md": {
+  "bytes": 4249,
+  "hosts": [
+   "www.aihero.dev"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/ask-matt/agents/openai.yaml": {
+  "bytes": 137
+ },
+ "mattpocock_skills/skills/engineering/retro/SKILL.md": {
+  "bytes": 4379
+ },
+ "mattpocock_skills/skills/engineering/retro/agents/openai.yaml": {
+  "bytes": 146
+ },
+ "mattpocock_skills/skills/engineering/research/SKILL.md": {
+  "bytes": 832
+ },
+ "mattpocock_skills/skills/engineering/research/agents/openai.yaml": {
+  "bytes": 94
+ },
+ "mattpocock_skills/skills/engineering/improve-codebase-architecture/SKILL.md": {
+  "bytes": 5967
+ },
+ "mattpocock_skills/skills/engineering/improve-codebase-architecture/HTML-REPORT.md": {
+  "bytes": 6641,
+  "hosts": [
+   "cdn.jsdelivr.net",
+   "cdn.tailwindcss.com"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/improve-codebase-architecture/agents/openai.yaml": {
+  "bytes": 166
+ },
+ "mattpocock_skills/skills/engineering/wayfinder/SKILL.md": {
+  "bytes": 12269,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "mattpocock_skills/skills/engineering/wayfinder/agents/openai.yaml": {
+  "bytes": 144
+ },
+ "mattpocock_skills/skills/engineering/prototype/SKILL.md": {
+  "bytes": 2603
+ },
+ "mattpocock_skills/skills/engineering/prototype/UI.md": {
+  "bytes": 6913,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  }
+ },
+ "mattpocock_skills/skills/engineering/prototype/LOGIC.md": {
+  "bytes": 6036
+ },
+ "mattpocock_skills/skills/engineering/prototype/agents/openai.yaml": {
+  "bytes": 100
+ },
+ "mattpocock_skills/skills/engineering/pr/CREDITS.md": {
+  "bytes": 604,
+  "hosts": [
+   "github.com"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/pr/SKILL.md": {
+  "bytes": 4169,
+  "hosts": [
+   "github.com"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/pr/agents/openai.yaml": {
+  "bytes": 93
+ },
+ "mattpocock_skills/skills/engineering/grill-with-docs/SKILL.md": {
+  "bytes": 247
+ },
+ "mattpocock_skills/skills/engineering/grill-with-docs/agents/openai.yaml": {
+  "bytes": 145
+ },
+ "mattpocock_skills/skills/engineering/domain-modeling/GLOSSARY-FORMAT.md": {
+  "bytes": 2504
+ },
+ "mattpocock_skills/skills/engineering/domain-modeling/SKILL.md": {
+  "bytes": 3426,
+  "hosts": [
+   "martinfowler.com"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/domain-modeling/ADR-FORMAT.md": {
+  "bytes": 2981
+ },
+ "mattpocock_skills/skills/engineering/domain-modeling/agents/openai.yaml": {
+  "bytes": 101
+ },
+ "mattpocock_skills/skills/engineering/diagnosing-bugs/SKILL.md": {
+  "bytes": 8664,
+  "hits": {
+   "net": [
+    "Curl "
+   ],
+   "telemetry": [
+    "plausible"
+   ]
+  }
+ },
+ "mattpocock_skills/skills/engineering/diagnosing-bugs/agents/openai.yaml": {
+  "bytes": 103
+ },
+ "mattpocock_skills/skills/engineering/diagnosing-bugs/scripts/hitl-loop.template.sh": {
+  "bytes": 1316,
+  "hosts": [
+   "localhost:3000"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/setup-matt-pocock-skills/SKILL.md": {
+  "bytes": 7445,
+  "hosts": [
+   "gitlab.com",
+   "martinfowler.com"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md": {
+  "bytes": 5299
+ },
+ "mattpocock_skills/skills/engineering/setup-matt-pocock-skills/triage-labels.md": {
+  "bytes": 1057
+ },
+ "mattpocock_skills/skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md": {
+  "bytes": 1817
+ },
+ "mattpocock_skills/skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md": {
+  "bytes": 3992,
+  "hosts": [
+   "gitlab.com"
+  ]
+ },
+ "mattpocock_skills/skills/engineering/setup-matt-pocock-skills/domain.md": {
+  "bytes": 2042
+ },
+ "mattpocock_skills/skills/engineering/setup-matt-pocock-skills/agents/openai.yaml": {
+  "bytes": 152
+ },
+ "mattpocock_skills/skills/engineering/codebase-design/SKILL.md": {
+  "bytes": 6446
+ },
+ "mattpocock_skills/skills/engineering/codebase-design/DEEPENING.md": {
+  "bytes": 2553
+ },
+ "mattpocock_skills/skills/engineering/codebase-design/DESIGN-IT-TWICE.md": {
+  "bytes": 2699
+ },
+ "mattpocock_skills/skills/engineering/codebase-design/agents/openai.yaml": {
+  "bytes": 102
+ },
+ "mattpocock_skills/skills/engineering/to-tickets/SKILL.md": {
+  "bytes": 5775
+ },
+ "mattpocock_skills/skills/engineering/to-tickets/agents/openai.yaml": {
+  "bytes": 146
+ },
+ "mattpocock_skills/skills/engineering/tdd/SKILL.md": {
+  "bytes": 3926
+ },
+ "mattpocock_skills/skills/engineering/tdd/tests.md": {
+  "bytes": 2214
+ },
+ "mattpocock_skills/skills/engineering/tdd/mocking.md": {
+  "bytes": 1481,
+  "hits": {
+   "net": [
+    "fetch("
+   ],
+   "secrets": [
+    "process.env.STRIPE_KEY"
+   ]
+  }
+ },
+ "mattpocock_skills/skills/engineering/tdd/agents/openai.yaml": {
+  "bytes": 87
+ },
+ "mattpocock_skills/skills/engineering/code-review/SKILL.md": {
+  "bytes": 6706
+ },
+ "mattpocock_skills/skills/engineering/code-review/agents/openai.yaml": {
+  "bytes": 100
+ },
+ "mattpocock_skills/skills/engineering/implement/SKILL.md": {
+  "bytes": 675
+ },
+ "mattpocock_skills/skills/engineering/implement/agents/openai.yaml": {
+  "bytes": 139
+ },
+ "mattpocock_skills/skills/engineering/to-spec/SKILL.md": {
+  "bytes": 3043
+ },
+ "mattpocock_skills/skills/engineering/to-spec/agents/openai.yaml": {
+  "bytes": 135
+ },
+ "mattpocock_skills/skills/engineering/triage/SKILL.md": {
+  "bytes": 6558
+ },
+ "mattpocock_skills/skills/engineering/triage/OUT-OF-SCOPE.md": {
+  "bytes": 4667
+ },
+ "mattpocock_skills/skills/engineering/triage/AGENT-BRIEF.md": {
+  "bytes": 7942
+ },
+ "mattpocock_skills/skills/engineering/triage/agents/openai.yaml": {
+  "bytes": 135
+ },
+ "mattpocock_skills/skills/productivity/README.md": {
+  "bytes": 1481
+ },
+ "mattpocock_skills/skills/productivity/wait-what/SKILL.md": {
+  "bytes": 396
+ },
+ "mattpocock_skills/skills/productivity/wait-what/agents/openai.yaml": {
+  "bytes": 158
+ },
+ "mattpocock_skills/skills/productivity/to-questionnaire/SKILL.md": {
+  "bytes": 2904
+ },
+ "mattpocock_skills/skills/productivity/to-questionnaire/agents/openai.yaml": {
+  "bytes": 166
+ },
+ "mattpocock_skills/skills/productivity/grill-me/SKILL.md": {
+  "bytes": 157
+ },
+ "mattpocock_skills/skills/productivity/grill-me/agents/openai.yaml": {
+  "bytes": 137
+ },
+ "mattpocock_skills/skills/productivity/writing-for-agents/SKILL.md": {
+  "bytes": 10886
+ },
+ "mattpocock_skills/skills/productivity/writing-for-agents/SKILL-MECHANICS.md": {
+  "bytes": 2629
+ },
+ "mattpocock_skills/skills/productivity/writing-for-agents/agents/openai.yaml": {
+  "bytes": 102
+ },
+ "mattpocock_skills/skills/productivity/grilling/SKILL.md": {
+  "bytes": 1921
+ },
+ "mattpocock_skills/skills/productivity/grilling/agents/openai.yaml": {
+  "bytes": 113
+ },
+ "mattpocock_skills/skills/productivity/handoff/SKILL.md": {
+  "bytes": 1136
+ },
+ "mattpocock_skills/skills/productivity/handoff/agents/openai.yaml": {
+  "bytes": 141
+ },
+ "mattpocock_skills/skills/productivity/teach/RESOURCES-FORMAT.md": {
+  "bytes": 1924,
+  "hosts": [
+   "example.com",
+   "reddit.com"
+  ]
+ },
+ "mattpocock_skills/skills/productivity/teach/SKILL.md": {
+  "bytes": 9733
+ },
+ "mattpocock_skills/skills/productivity/teach/LEARNING-RECORD-FORMAT.md": {
+  "bytes": 2653
+ },
+ "mattpocock_skills/skills/productivity/teach/MISSION-FORMAT.md": {
+  "bytes": 1540
+ },
+ "mattpocock_skills/skills/productivity/teach/agents/openai.yaml": {
+  "bytes": 139
+ },
+ "mattpocock_skills/skills/misc/README.md": {
+  "bytes": 684
+ },
+ "mattpocock_skills/skills/misc/migrate-to-shoehorn/SKILL.md": {
+  "bytes": 2795
+ },
+ "mattpocock_skills/skills/misc/migrate-to-shoehorn/agents/openai.yaml": {
+  "bytes": 110
+ },
+ "mattpocock_skills/skills/misc/scaffold-exercises/SKILL.md": {
+  "bytes": 3589
+ },
+ "mattpocock_skills/skills/misc/scaffold-exercises/agents/openai.yaml": {
+  "bytes": 108
+ },
+ "mattpocock_skills/skills/misc/git-guardrails-claude-code/SKILL.md": {
+  "bytes": 2313,
+  "hits": {
+   "persist": [
+    "settings.json"
+   ]
+  }
+ },
+ "mattpocock_skills/skills/misc/git-guardrails-claude-code/agents/openai.yaml": {
+  "bytes": 112
+ },
+ "mattpocock_skills/skills/misc/git-guardrails-claude-code/scripts/block-dangerous-git.sh": {
+  "bytes": 507
+ },
+ "mattpocock_skills/skills/misc/setup-pre-commit/SKILL.md": {
+  "bytes": 2258
+ },
+ "mattpocock_skills/skills/misc/setup-pre-commit/agents/openai.yaml": {
+  "bytes": 99
+ },
+ "DietrichGebert_ponytail/skills/plugin.json": {
+  "bytes": 167
+ },
+ "DietrichGebert_ponytail/skills/ponytail/SKILL.md": {
+  "bytes": 3496
+ },
+ "DietrichGebert_ponytail/skills/ponytail-review/SKILL.md": {
+  "bytes": 5314
+ },
+ "DietrichGebert_ponytail/skills/ponytail-audit/SKILL.md": {
+  "bytes": 5417
+ },
+ "DietrichGebert_ponytail/skills/ponytail-task-to-pr/SKILL.md": {
+  "bytes": 8334
+ },
+ "DietrichGebert_ponytail/skills/ponytail-help/SKILL.md": {
+  "bytes": 3361,
+  "hosts": [
+   "github.com"
+  ]
+ },
+ "DietrichGebert_ponytail/skills/ponytail-debt/SKILL.md": {
+  "bytes": 1769
+ },
+ "DietrichGebert_ponytail/skills/ponytail-gain/SKILL.md": {
+  "bytes": 2164
+ },
+ "DietrichGebert_ponytail/hooks/ponytail-instructions.js": {
+  "bytes": 5565
+ },
+ "DietrichGebert_ponytail/hooks/ponytail-statusline.sh": {
+  "bytes": 696
+ },
+ "DietrichGebert_ponytail/hooks/ponytail-map.js": {
+  "bytes": 5439,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile"
+   ]
+  }
+ },
+ "DietrichGebert_ponytail/hooks/qoder-hooks.json": {
+  "bytes": 718,
+  "hits": {
+   "persist": [
+    "hooks.json"
+   ]
+  },
+  "hosts": [
+   "docs.qoder.com"
+  ]
+ },
+ "DietrichGebert_ponytail/hooks/claude-codex-hooks.json": {
+  "bytes": 1272
+ },
+ "DietrichGebert_ponytail/hooks/ponytail-subagent.js": {
+  "bytes": 3497
+ },
+ "DietrichGebert_ponytail/hooks/ponytail-activate.js": {
+  "bytes": 9382,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile"
+   ],
+   "persist": [
+    "settings.json"
+   ]
+  }
+ },
+ "DietrichGebert_ponytail/hooks/ponytail-mode-tracker.js": {
+  "bytes": 10370,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawn("
+   ]
+  }
+ },
+ "DietrichGebert_ponytail/hooks/claude-band.json": {
+  "bytes": 64
+ },
+ "DietrichGebert_ponytail/hooks/ponytail-band-import.js": {
+  "bytes": 54760,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "spawnSync"
+   ]
+  },
+  "hosts": [
+   "platform.claude.com"
+  ]
+ },
+ "DietrichGebert_ponytail/hooks/cursor-hooks.json": {
+  "bytes": 322
+ },
+ "DietrichGebert_ponytail/hooks/ponytail-config.js": {
+  "bytes": 12168,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile"
+   ]
+  }
+ },
+ "DietrichGebert_ponytail/hooks/copilot-hooks.json": {
+  "bytes": 1011,
+  "hits": {
+   "obfusc": [
+    "fromCharCode"
+   ]
+  }
+ },
+ "DietrichGebert_ponytail/hooks/ponytail-statusline.ps1": {
+  "bytes": 885
+ },
+ "DietrichGebert_ponytail/hooks/ponytail-runtime.js": {
+  "bytes": 7719,
+  "hits": {
+   "persist": [
+    "hooks.json"
+   ]
+  }
+ },
+ "DietrichGebert_ponytail/hooks/band/types.d.ts": {
+  "bytes": 808
+ },
+ "DietrichGebert_ponytail/hooks/band/register.tsx": {
+  "bytes": 27106,
+  "hits": {
+   "net": [
+    "fetch("
+   ]
+  }
+ },
+ "DietrichGebert_ponytail/hooks/band/definition-search.mjs": {
+  "bytes": 1660
+ },
+ "DietrichGebert_ponytail/hooks/band/metrics.ts": {
+  "bytes": 15622,
+  "hits": {
+   "exec": [
+    "exec("
+   ]
+  },
+  "hosts": [
+   "www.w3.org"
+  ]
+ },
+ "DietrichGebert_ponytail/hooks/band/logo.ts": {
+  "bytes": 49871,
+  "long_line": 49714
+ },
+ "DietrichGebert_ponytail/hooks/band/board.ts": {
+  "bytes": 47267,
+  "hosts": [
+   "www.w3.org"
+  ]
+ },
+ "DietrichGebert_ponytail/hooks/band/ledger.js": {
+  "bytes": 17205,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "execFile"
+   ],
+   "destructive": [
+    "rmSync(stage, { recursive"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/advise.test.cjs": {
+  "bytes": 14908,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ]
+  },
+  "hosts": [
+   "example.com",
+   "github.com",
+   "registry.npmjs.org"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/ATTACK-CLASSES.md": {
+  "bytes": 50859,
+  "hits": {
+   "net": [
+    "WebSocket"
+   ],
+   "exec": [
+    "child_process",
+    "eval(",
+    "exec(",
+    "popen",
+    "subprocess"
+   ],
+   "secrets": [
+    "Credentials",
+    "credentials"
+   ],
+   "telemetry": [
+    "analytics"
+   ],
+   "inject": [
+    "exfiltrat"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/MEMORY-SAFETY-AND-BINARY.md": {
+  "bytes": 15941
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/validate-findings.test.cjs": {
+  "bytes": 42909,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ],
+   "destructive": [
+    "rmSync(directory, { recursive"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/CLOUD-AND-DEPLOYMENT.md": {
+  "bytes": 20075,
+  "hits": {
+   "net": [
+    "websocket"
+   ],
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md": {
+  "bytes": 13973,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ],
+   "telemetry": [
+    "Analytics",
+    "analytics"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/ORG-CONTEXT-TEMPLATE.md": {
+  "bytes": 1825
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/validate-coverage-ledger.cjs": {
+  "bytes": 40435,
+  "hits": {
+   "obfusc": [
+    "fromCharCode"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/SKILL.md": {
+  "bytes": 37237,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/attack-classes.test.cjs": {
+  "bytes": 24884,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "execFile"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md": {
+  "bytes": 14117,
+  "hits": {
+   "net": [
+    "curl "
+   ],
+   "secrets": [
+    "GITHUB_TOKEN",
+    "credentials",
+    "github_token"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/framework-defaults.test.cjs": {
+  "bytes": 14690,
+  "hits": {
+   "net": [
+    "fetch("
+   ],
+   "secrets": [
+    "credentials"
+   ]
+  },
+  "hosts": [
+   "b;",
+   "localhost:8000\\n"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/DELEGATION.md": {
+  "bytes": 16933,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md": {
+  "bytes": 13922,
+  "hits": {
+   "net": [
+    "websocket"
+   ],
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/HUNTING.md": {
+  "bytes": 22246,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/validate-coverage-ledger.test.cjs": {
+  "bytes": 42939,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ],
+   "destructive": [
+    "rmSync(ARTIFACT_ROOT, { recursive",
+    "rmSync(directory, { recursive"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/DIFF-REVIEW.md": {
+  "bytes": 25558
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/org-context.cjs": {
+  "bytes": 5051
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/WEB-PROTOCOL-AND-AUTH.md": {
+  "bytes": 27359,
+  "hits": {
+   "net": [
+    "websocket"
+   ],
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/advise.cjs": {
+  "bytes": 28150,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile"
+   ],
+   "destructive": [
+    "rmSync(tmp, { recursive"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/attack-classes.cjs": {
+  "bytes": 23695,
+  "hits": {
+   "exec": [
+    "exec("
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/prompt-parts.md": {
+  "bytes": 9471,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md": {
+  "bytes": 15618,
+  "hits": {
+   "secrets": [
+    "credentials",
+    "keychain"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/framework-defaults.cjs": {
+  "bytes": 5482
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/org-context.test.cjs": {
+  "bytes": 10186,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/VALIDATION-AND-REPORTING.md": {
+  "bytes": 17931
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/FRAMEWORK-DEFAULTS.md": {
+  "bytes": 24605,
+  "hits": {
+   "net": [
+    "WebSocket",
+    "curl ",
+    "fetch("
+   ],
+   "secrets": [
+    "CREDENTIALS",
+    "credentials"
+   ]
+  },
+  "hosts": [
+   "developers.cloudflare.com"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/THREAT-MODEL.md": {
+  "bytes": 11168
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/CLIENT-SIDE.md": {
+  "bytes": 11765,
+  "hits": {
+   "net": [
+    "WebSocket",
+    "websocket"
+   ],
+   "secrets": [
+    "credentials"
+   ],
+   "telemetry": [
+    "Analytics",
+    "analytics",
+    "posthog"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/AI-AND-LLM.md": {
+  "bytes": 15520,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ],
+   "telemetry": [
+    "telemetry"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/UNIT-REVIEW.md": {
+  "bytes": 62577,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/report-schema.json": {
+  "bytes": 14494
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/validate-findings.cjs": {
+  "bytes": 35767
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/RECONNAISSANCE.md": {
+  "bytes": 18551
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md": {
+  "bytes": 13491,
+  "hits": {
+   "exec": [
+    "subprocess"
+   ],
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/lifecycle-flow.md": {
+  "bytes": 2693
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/merge-units.test.cjs": {
+  "bytes": 44373,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ]
+  },
+  "hosts": [
+   "example.com"
+  ],
+  "hidden_unicode": 2
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/plan-units.cjs": {
+  "bytes": 33001,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/final-report.test.cjs": {
+  "bytes": 31260,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/instructions.md": {
+  "bytes": 5587
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/candidate-rules.md": {
+  "bytes": 2807
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/cross-unit.cjs": {
+  "bytes": 102542,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "execFile"
+   ],
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/entry-group.md": {
+  "bytes": 3444
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/plan-units.test.cjs": {
+  "bytes": 26175,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile",
+    "spawnSync"
+   ],
+   "persist": [
+    "settings.json"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/entry-inventory.md": {
+  "bytes": 5508
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/cross-unit.md": {
+  "bytes": 9050
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/merge-units.cjs": {
+  "bytes": 46390,
+  "hits": {
+   "exec": [
+    "exec("
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/lifecycle-inventory.md": {
+  "bytes": 3133
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/cross-unit.test.cjs": {
+  "bytes": 65510,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile",
+    "spawnSync"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/verify.md": {
+  "bytes": 6695,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/chain.md": {
+  "bytes": 3070
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/final-report.cjs": {
+  "bytes": 34564
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/dep-parser.md": {
+  "bytes": 4433
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/variant.md": {
+  "bytes": 2735
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/examples/github-actions.yml": {
+  "bytes": 7487,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/unit-review/examples/gitlab-ci.yml": {
+  "bytes": 6610,
+  "hits": {
+   "net": [
+    "curl "
+   ]
+  },
+  "hosts": [
+   "gitlab.example.com"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/gate.cjs": {
+  "bytes": 59843,
+  "hosts": [
+   "json.schemastore.org"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/gate.test.cjs": {
+  "bytes": 84320,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ],
+   "destructive": [
+    "rmSync(directory, { recursive"
+   ]
+  },
+  "hosts": [
+   "evil.example",
+   "json.schemastore.org",
+   "x",
+   "x.test"
+  ],
+  "hidden_unicode": 1
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/build-packet.test.cjs": {
+  "bytes": 68737,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "execFile",
+    "execSync",
+    "spawnSync"
+   ],
+   "destructive": [
+    "rmSync(directory, { recursive"
+   ],
+   "persist": [
+    "settings.json"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/host-contract.test.cjs": {
+  "bytes": 2277
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/build-packet.cjs": {
+  "bytes": 51666,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "execFile"
+   ],
+   "persist": [
+    "path="
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/instructions.md": {
+  "bytes": 8106
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/instructions.host.md": {
+  "bytes": 12356,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/review-schema.json": {
+  "bytes": 1627,
+  "hosts": [
+   "json-schema.org"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/verify.md": {
+  "bytes": 2503
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/examples/github-actions.yml": {
+  "bytes": 8989,
+  "hits": {
+   "secrets": [
+    "credentials"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/diff-review/examples/gitlab-ci.yml": {
+  "bytes": 7605,
+  "hits": {
+   "net": [
+    "curl "
+   ]
+  },
+  "hosts": [
+   "gitlab.example.com"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/delegate/run-agents.test.cjs": {
+  "bytes": 16752,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ],
+   "destructive": [
+    "rmSync(dir, { recursive"
+   ]
+  }
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/delegate/omp-source.py": {
+  "bytes": 4216
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/delegate/omp-source.test.py": {
+  "bytes": 1964,
+  "hits": {
+   "exec": [
+    "exec("
+   ]
+  },
+  "hosts": [
+   "example.invalid"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/delegate/run-agents.cjs": {
+  "bytes": 32456,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "spawn(",
+    "spawnSync"
+   ],
+   "secrets": [
+    "credentials"
+   ],
+   "persist": [
+    ".bashrc"
+   ]
+  },
+  "hosts": [
+   "invalid.invalid",
+   "opencode.ai"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/delegate/omp-audit-reader.md": {
+  "bytes": 662
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/deps/scan-deps.cjs": {
+  "bytes": 52348,
+  "hits": {
+   "net": [
+    "fetch(",
+    "socket."
+   ],
+   "exec": [
+    "child_process",
+    "exec(",
+    "execFile"
+   ],
+   "telemetry": [
+    "telemetry"
+   ]
+  },
+  "hosts": [
+   "api.nuget.org",
+   "api.osv.dev",
+   "crates.io",
+   "go.dev",
+   "hex.pm",
+   "osv.dev",
+   "packagist.org",
+   "proxy.golang.org",
+   "pub.dev",
+   "pypi.org",
+   "registry.npmjs.org",
+   "repo.hex.pm",
+   "repo.packagist.org",
+   "repo1.maven.org",
+   "rubygems.org"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/deps/scan-deps.test.cjs": {
+  "bytes": 33577,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ]
+  },
+  "hosts": [
+   "api.github.com",
+   "api.nuget.org",
+   "artifactory.corp.example",
+   "corp.repo.packagist.com",
+   "crates.corp.example",
+   "example.com",
+   "gems.corp.example",
+   "git.corp.example",
+   "github.com",
+   "maven.corp.example",
+   "nexus.corp.example",
+   "npm.corp.example",
+   "packagist.org",
+   "pkgs.dev.azure.com",
+   "pub.corp.example\\"
+  ]
+ },
+ "cloudflare_security-audit-skill/skills/security-audit/deps/parsers.cjs": {
+  "bytes": 9733,
+  "hits": {
+   "net": [
+    "urllib",
+    "websocket"
+   ]
+  }
+ },
+ "vercel-labs_skills/skills/find-skills/SKILL.md": {
+  "bytes": 5472,
+  "hosts": [
+   "skills.sh"
+  ]
+ }
+}
