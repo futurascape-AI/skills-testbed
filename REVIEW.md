@@ -32,6 +32,29 @@ Reviewed on 12 Dec 2026, against the upstream commits listed in [SOURCES.md](SOU
 | cloudflare-security-audit | ✅ Pass | `deps/scan-deps.cjs` sends package names and versions to osv.dev and public package registries to check for known vulnerabilities. `delegate/run-agents.cjs` starts audit sub-agents in a read-only sandbox, asks for approval first (`--yes`), and runs a probe to confirm the sandbox holds. The hidden Unicode found is in test fixtures that check that output strips bidirectional characters. |
 | find-skills | ✅ Pass, with note | Instructions only. It installs a skill only after you say yes, with `npx skills add … -g -y`. It judges skills by star and install counts, not by reading the SKILL.md, so read any skill it suggests before installing it. |
 
+## Round 2: alternate brand styles (12 Dec 2026)
+
+Added to give Futurascape alternate visual styles for brands other than its own.
+
+| Skill | Verdict | What it does on your machine |
+|---|---|---|
+| hallmark | ✅ Pass | Local Node scripts. `theme.mjs photos --save` downloads only from upload.wikimedia.org (enforced in code). `imagegen.mjs` calls Together AI only if you set `TOGETHER_API_KEY`. The edit-time lint hook is installed only if you run `install-hook.mjs`. Screenshots use a local Chrome. 187 files scanned ([review/scan-results-hallmark.json](review/scan-results-hallmark.json)). The hidden Unicode found is an emoji-detection pattern in `sloplint.mjs`. |
+
+### Working tests
+
+Run in an isolated copy, with nothing installed globally.
+
+- **hallmark:**
+  - `theme.mjs validate` passed all 50 themes.
+  - `theme.mjs deal --genre editorial` on a sample brief ("luxury chauffeur service in Montreal, bilingual, corporate clients") returned 3 fitting themes: Atelier, Hedgerow and Solstice.
+  - `sloplint.mjs` flagged 3 failures on its own "before" fixture (no focus styling, no overflow clip, no stamp) and passed its editorial exemplar.
+  - Upstream `theme.test.mjs`: 2 passed, 0 failed.
+- **ui-ux-pro-max:**
+  - `search.py --design-system` on the same brief returned a complete system: pattern, style, 16 colour tokens, type pairing and a pre-delivery checklist.
+  - Contrast spot-check of the output: accent on white 4.92:1, foreground on background 18.92:1, muted text 6.38:1. All pass WCAG AA.
+  - Its bundled pytest suite expects the full upstream repo layout and does not run from the vendored folder. This is not a defect in the skill.
+- **Quality note:** UI UX Pro Max proposed a feature-card grid and "Liquid Glass" for a chauffeur brand. That is generic, and Futurascape's anti-patterns reject the card grid. Hallmark's themes are more distinct. Use Hallmark for brand direction and UI UX Pro Max for tokens and stack guidance.
+
 ## Not reviewed
 
 - The installers (`npx impeccable install`, `uipro`, `npx skills`, plugin marketplaces). This repo vendors only the skill folders those installers copy.

@@ -12,3 +12,4 @@ Every folder under `skills/` is an unmodified copy of the upstream skill folder 
 | ponytail | https://github.com/DietrichGebert/ponytail | d8e53ca786223414e318c1ee57ee2706a6c3a39f | MIT, DietrichGebert | `skills/`, `hooks/` |
 | cloudflare-security-audit | https://github.com/cloudflare/security-audit-skill | b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6 | MIT, Cloudflare, Inc. | `skills/security-audit` |
 | find-skills | https://github.com/vercel-labs/skills | d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3 | MIT, Vercel, Inc. | `skills/find-skills` |
+| hallmark | https://github.com/Nutlope/hallmark | 04977e15f3dfd6ee4b74c887dac3eb52665d6c92 | MIT, Hallmark contributors | `skills/hallmark` |

@@ -19,6 +19,7 @@ An open test bench for third-party agent skills, kept by Futurascape AI. Each sk
 | ponytail | ✅ |
 | cloudflare-security-audit | ✅ |
 | find-skills | ✅ with note |
+| hallmark (50 brand themes) | ✅ |
 
 ## Using a skill from here
 

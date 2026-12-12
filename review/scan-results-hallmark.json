@@ -1,0 +1,1067 @@
+{
+ "Nutlope_hallmark/skills/hallmark/SKILL.md": {
+  "bytes": 18239,
+  "hosts": [
+   "localhost:"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/LICENSE": {
+  "bytes": 1078
+ },
+ "Nutlope_hallmark/skills/hallmark/references/patterns.md": {
+  "bytes": 10928,
+  "hits": {
+   "net": [
+    "fetch("
+   ]
+  },
+  "hosts": [
+   "upload.wikimedia.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/imagery.md": {
+  "bytes": 14343,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  },
+  "hosts": [
+   "cdn.simpleicons.org",
+   "localhost:3000"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/flow.md": {
+  "bytes": 16750,
+  "hosts": [
+   "localhost:"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/texture.md": {
+  "bytes": 6082,
+  "hosts": [
+   "www.w3.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/interaction-and-states.md": {
+  "bytes": 6034
+ },
+ "Nutlope_hallmark/skills/hallmark/references/data-viz.md": {
+  "bytes": 3398
+ },
+ "Nutlope_hallmark/skills/hallmark/references/anatomy.md": {
+  "bytes": 7037
+ },
+ "Nutlope_hallmark/skills/hallmark/references/comp.md": {
+  "bytes": 7669
+ },
+ "Nutlope_hallmark/skills/hallmark/references/dark-mode.md": {
+  "bytes": 3919
+ },
+ "Nutlope_hallmark/skills/hallmark/references/design-md.md": {
+  "bytes": 3061
+ },
+ "Nutlope_hallmark/skills/hallmark/references/review-finish.md": {
+  "bytes": 3865
+ },
+ "Nutlope_hallmark/skills/hallmark/references/layout.md": {
+  "bytes": 16258
+ },
+ "Nutlope_hallmark/skills/hallmark/references/craft.md": {
+  "bytes": 19279
+ },
+ "Nutlope_hallmark/skills/hallmark/references/fonts.md": {
+  "bytes": 5302,
+  "hosts": [
+   "api.fontshare.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/export-formats.md": {
+  "bytes": 6294
+ },
+ "Nutlope_hallmark/skills/hallmark/references/direction.md": {
+  "bytes": 7525
+ },
+ "Nutlope_hallmark/skills/hallmark/references/scroll-choreography.md": {
+  "bytes": 6099
+ },
+ "Nutlope_hallmark/skills/hallmark/references/redesign.md": {
+  "bytes": 12231,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/references/gates.md": {
+  "bytes": 39061,
+  "long_line": 2274
+ },
+ "Nutlope_hallmark/skills/hallmark/references/responsive.md": {
+  "bytes": 3504
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures.md": {
+  "bytes": 14614,
+  "hits": {
+   "telemetry": [
+    "plausible"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/references/microinteractions.md": {
+  "bytes": 6484
+ },
+ "Nutlope_hallmark/skills/hallmark/references/brand-truth.md": {
+  "bytes": 3685
+ },
+ "Nutlope_hallmark/skills/hallmark/references/review-hero.md": {
+  "bytes": 2548
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/19-map-diagram.md": {
+  "bytes": 1497
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/11-catalogue.md": {
+  "bytes": 1495
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/06-conversational-faq.md": {
+  "bytes": 1530
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/09-quote-led.md": {
+  "bytes": 1666
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/15-split-studio.md": {
+  "bytes": 1426
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/16-feature-stack.md": {
+  "bytes": 1753
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/21-component-playground.md": {
+  "bytes": 1315
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/20-ecosystem-index.md": {
+  "bytes": 1315
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/12-letter.md": {
+  "bytes": 1282
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/13-index-first.md": {
+  "bytes": 1237
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/17-type-specimen.md": {
+  "bytes": 1211
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/10-specimen.md": {
+  "bytes": 1527
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/08-photographic.md": {
+  "bytes": 1554
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/01-bento-grid.md": {
+  "bytes": 1554
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/07-manifesto.md": {
+  "bytes": 1931
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/02-long-document.md": {
+  "bytes": 1833
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/14-narrative-workflow.md": {
+  "bytes": 2096
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/18-portfolio-grid.md": {
+  "bytes": 1177
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/03-marquee-hero.md": {
+  "bytes": 1649
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/05-workbench.md": {
+  "bytes": 1671
+ },
+ "Nutlope_hallmark/skills/hallmark/references/macrostructures/04-stat-led.md": {
+  "bytes": 1923
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/piste.jpg": {
+  "bytes": 118882,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/vantage.md": {
+  "bytes": 7295,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/cobalt.md": {
+  "bytes": 7990,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/formwork.jpg": {
+  "bytes": 116193,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/riso.md": {
+  "bytes": 7585,
+  "hosts": [
+   "api.fontshare.com",
+   "fonts.googleapis.com",
+   "www.w3.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/kiln.jpg": {
+  "bytes": 91613,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/formwork.md": {
+  "bytes": 7444,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/almanac.jpg": {
+  "bytes": 99885,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/wayfind.jpg": {
+  "bytes": 101995,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/manifesto.jpg": {
+  "bytes": 85855,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/brutal.md": {
+  "bytes": 7065,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/ink.md": {
+  "bytes": 7347,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/carnival.md": {
+  "bytes": 7588,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/ribbon.jpg": {
+  "bytes": 67143,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/blueprint.jpg": {
+  "bytes": 101363,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/broadside.md": {
+  "bytes": 7360,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/hum.jpg": {
+  "bytes": 130495,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/terrazzo.jpg": {
+  "bytes": 146188,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/dose.jpg": {
+  "bytes": 79672,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/vellum.md": {
+  "bytes": 7606,
+  "hosts": [
+   "fonts.googleapis.com",
+   "www.w3.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/solstice.jpg": {
+  "bytes": 100411,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/arcade.jpg": {
+  "bytes": 101185,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/garden.md": {
+  "bytes": 7041,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/atelier.md": {
+  "bytes": 7851,
+  "hosts": [
+   "api.fontshare.com",
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/coral.md": {
+  "bytes": 7966,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  },
+  "hosts": [
+   "api.fontshare.com",
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/furrow.jpg": {
+  "bytes": 148449,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/dusk.jpg": {
+  "bytes": 93157,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/cobalt.jpg": {
+  "bytes": 103331,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/loom.md": {
+  "bytes": 7578,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/pasteup.jpg": {
+  "bytes": 111056,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/wayfind.md": {
+  "bytes": 7351,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/overprint.md": {
+  "bytes": 7597,
+  "hosts": [
+   "fonts.googleapis.com",
+   "www.w3.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/grid.md": {
+  "bytes": 7803,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/console.jpg": {
+  "bytes": 70036,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/rim.jpg": {
+  "bytes": 115325,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/README.md": {
+  "bytes": 7649,
+  "hits": {
+   "telemetry": [
+    "analytics"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/rim.md": {
+  "bytes": 7018,
+  "hits": {
+   "telemetry": [
+    "telemetry"
+   ]
+  },
+  "hosts": [
+   "api.fontshare.com",
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/atelier.jpg": {
+  "bytes": 91926,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/ultraviolet.md": {
+  "bytes": 7359,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/terminal.jpg": {
+  "bytes": 89868,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/spore.jpg": {
+  "bytes": 70176,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/vantage.jpg": {
+  "bytes": 112234,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/newsprint.jpg": {
+  "bytes": 154148,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/darkroom.md": {
+  "bytes": 7591,
+  "hosts": [
+   "fonts.googleapis.com",
+   "www.w3.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/ink.jpg": {
+  "bytes": 75097,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/brutal.jpg": {
+  "bytes": 114728,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/hum.md": {
+  "bytes": 7485,
+  "hosts": [
+   "api.fontshare.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/solstice.md": {
+  "bytes": 7346,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/grid.jpg": {
+  "bytes": 73542,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/furrow.md": {
+  "bytes": 7914,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/terrazzo.md": {
+  "bytes": 7034,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/hedgerow.jpg": {
+  "bytes": 123319,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/bloom.md": {
+  "bytes": 7995,
+  "hosts": [
+   "api.fontshare.com",
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/sticker.md": {
+  "bytes": 7554,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/arcade.md": {
+  "bytes": 7504,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/spore.md": {
+  "bytes": 7312,
+  "hosts": [
+   "fonts.googleapis.com",
+   "www.w3.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/ribbon.md": {
+  "bytes": 7906,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/pasteup.md": {
+  "bytes": 7568,
+  "hosts": [
+   "fonts.googleapis.com",
+   "www.w3.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/coral.jpg": {
+  "bytes": 81948,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/terminal.md": {
+  "bytes": 7564,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/newsprint.md": {
+  "bytes": 7373,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/almanac.md": {
+  "bytes": 7491,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/loom.jpg": {
+  "bytes": 132303,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/midnight.jpg": {
+  "bytes": 86091,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/dose.md": {
+  "bytes": 7912,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/squeeze.jpg": {
+  "bytes": 105257,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/lumen.md": {
+  "bytes": 7604,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/squeeze.md": {
+  "bytes": 7579,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/refract.jpg": {
+  "bytes": 84000,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/specimen.jpg": {
+  "bytes": 64586,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/blueprint.md": {
+  "bytes": 7561,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/studio.jpg": {
+  "bytes": 113815,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/riso.jpg": {
+  "bytes": 113102,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/sport.md": {
+  "bytes": 7425,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/specimen.md": {
+  "bytes": 6880,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/lumen.jpg": {
+  "bytes": 106712,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/console.md": {
+  "bytes": 7598,
+  "hits": {
+   "telemetry": [
+    "telemetry"
+   ]
+  },
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/piste.md": {
+  "bytes": 7082,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/editorial.md": {
+  "bytes": 7551,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/hedgerow.md": {
+  "bytes": 7181,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/index.json": {
+  "bytes": 51051,
+  "hits": {
+   "telemetry": [
+    "analytics",
+    "telemetry"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/overprint.jpg": {
+  "bytes": 84649,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/broadside.jpg": {
+  "bytes": 131008,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/refract.md": {
+  "bytes": 7953,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/ultraviolet.jpg": {
+  "bytes": 72491,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/sport.jpg": {
+  "bytes": 109685,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/garden.jpg": {
+  "bytes": 149502,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/werkstatt.md": {
+  "bytes": 7441,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/halftone.md": {
+  "bytes": 7498,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/sticker.jpg": {
+  "bytes": 90110,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/kiln.md": {
+  "bytes": 7467,
+  "hosts": [
+   "api.fontshare.com",
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/midnight.md": {
+  "bytes": 6998,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/manifesto.md": {
+  "bytes": 7212,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/darkroom.jpg": {
+  "bytes": 154305,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/bloom.jpg": {
+  "bytes": 82847,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/werkstatt.jpg": {
+  "bytes": 114968,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/editorial.jpg": {
+  "bytes": 111404,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/halftone.jpg": {
+  "bytes": 104490,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/vellum.jpg": {
+  "bytes": 175505,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/carnival.jpg": {
+  "bytes": 132812,
+  "binary": ".jpg"
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/dusk.md": {
+  "bytes": 7955,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/themes/studio.md": {
+  "bytes": 7629,
+  "hosts": [
+   "fonts.googleapis.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/references/genres/modern-minimal.md": {
+  "bytes": 1551
+ },
+ "Nutlope_hallmark/skills/hallmark/references/genres/atmospheric.md": {
+  "bytes": 1664
+ },
+ "Nutlope_hallmark/skills/hallmark/references/genres/playful.md": {
+  "bytes": 1610
+ },
+ "Nutlope_hallmark/skills/hallmark/references/genres/editorial.md": {
+  "bytes": 1372
+ },
+ "Nutlope_hallmark/skills/hallmark/agents/openai.yaml": {
+  "bytes": 386
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/reroll-exhaustion.test.mjs": {
+  "bytes": 1985,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ],
+   "destructive": [
+    "rmSync(dir, {recursive"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/lint-hook.mjs": {
+  "bytes": 2603,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/sloplint.mjs": {
+  "bytes": 231740,
+  "hits": {
+   "net": [
+    "XMLHttpRequest",
+    "axios"
+   ],
+   "exec": [
+    "exec("
+   ],
+   "telemetry": [
+    "Track(",
+    "analytics",
+    "plausible"
+   ]
+  },
+  "hosts": [
+   "localhost:3000"
+  ],
+  "hidden_unicode": 1
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/sloplint-render.mjs": {
+  "bytes": 99965,
+  "hits": {
+   "net": [
+    "fetch("
+   ],
+   "exec": [
+    "child_process",
+    "exec(",
+    "execSync"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/picture.mjs": {
+  "bytes": 6423,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "execFile",
+    "execSync"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/capture.mjs": {
+  "bytes": 9659,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execSync"
+   ]
+  },
+  "hosts": [
+   "127.0.0.1:${port}"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/install-hook.mjs": {
+  "bytes": 3075,
+  "hits": {
+   "persist": [
+    "settings.json"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/install.mjs": {
+  "bytes": 6073,
+  "hits": {
+   "exec": [
+    "child_process",
+    "execFile"
+   ],
+   "destructive": [
+    "rmSync(dir, { recursive",
+    "rmSync(tmp, { recursive"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/photos.json": {
+  "bytes": 452868,
+  "hosts": [
+   "commons.wikimedia.org",
+   "upload.wikimedia.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/theme.mjs": {
+  "bytes": 59476,
+  "hits": {
+   "net": [
+    "fetch("
+   ],
+   "exec": [
+    "exec("
+   ]
+  },
+  "hosts": [
+   "github.com",
+   "upload.wikimedia.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/imagegen.mjs": {
+  "bytes": 4165,
+  "hits": {
+   "net": [
+    "fetch("
+   ],
+   "secrets": [
+    "process.env.TOGETHER_API_KEY"
+   ]
+  },
+  "hosts": [
+   "api.together.xyz"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/theme.test.mjs": {
+  "bytes": 2272,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ],
+   "destructive": [
+    "rmSync(dir, { recursive"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/refcheck.mjs": {
+  "bytes": 24529,
+  "hits": {
+   "exec": [
+    "child_process",
+    "exec(",
+    "spawnSync"
+   ],
+   "destructive": [
+    "rmSync(tmp, { recursive"
+   ],
+   "telemetry": [
+    "track("
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/sloplint-render.test.mjs": {
+  "bytes": 3940,
+  "hits": {
+   "exec": [
+    "eval("
+   ],
+   "destructive": [
+    "rmSync(dir, { recursive"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/capture.test.mjs": {
+  "bytes": 4400,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawn("
+   ],
+   "destructive": [
+    "rmSync(dir, { recursive"
+   ]
+  },
+  "hosts": [
+   "127.0.0.1:${server.address("
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/slopped.html": {
+  "bytes": 4865
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/exemplars/atmospheric.html": {
+  "bytes": 25070,
+  "hits": {
+   "net": [
+    "fetch("
+   ]
+  },
+  "hosts": [
+   "commons.wikimedia.org",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "upload.wikimedia.org",
+   "www.w3.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/exemplars/editorial.html": {
+  "bytes": 27259,
+  "hits": {
+   "net": [
+    "fetch("
+   ]
+  },
+  "hosts": [
+   "commons.wikimedia.org",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "upload.wikimedia.org",
+   "www.w3.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/exemplars/playful.html": {
+  "bytes": 27784,
+  "hits": {
+   "net": [
+    "fetch("
+   ]
+  },
+  "hosts": [
+   "commons.wikimedia.org",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "upload.wikimedia.org",
+   "www.w3.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/exemplars/modern-minimal.html": {
+  "bytes": 42033,
+  "hits": {
+   "net": [
+    "fetch("
+   ]
+  },
+  "hosts": [
+   "api.fontshare.com",
+   "commons.wikimedia.org",
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "upload.wikimedia.org"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/waiver/index.html": {
+  "bytes": 2870
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/eyebrow-pass/index.html": {
+  "bytes": 4977,
+  "hits": {
+   "telemetry": [
+    "telemetry"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/tailwind-pass/style.css": {
+  "bytes": 576,
+  "binary": ".css"
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/tailwind-pass/index.html": {
+  "bytes": 3839,
+  "hosts": [
+   "cdn.jsdelivr.net"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/tailwind-pass/Hero.tsx": {
+  "bytes": 1354
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/eyebrow-fail/index.html": {
+  "bytes": 4008
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/imagegen/imagegen.test.mjs": {
+  "bytes": 6700,
+  "hits": {
+   "exec": [
+    "child_process",
+    "spawnSync"
+   ],
+   "destructive": [
+    "rmSync(dir, { recursive"
+   ]
+  }
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/kept/before.html": {
+  "bytes": 1069,
+  "hits": {
+   "telemetry": [
+    "track("
+   ]
+  },
+  "hosts": [
+   "example.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/kept/after.html": {
+  "bytes": 1155,
+  "hosts": [
+   "example.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/tailwind-fail/style.css": {
+  "bytes": 207,
+  "binary": ".css"
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/tailwind-fail/index.html": {
+  "bytes": 3797,
+  "hosts": [
+   "cdn.tailwindcss.com"
+  ]
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/tailwind-fail/Feature.vue": {
+  "bytes": 698,
+  "binary": ".vue"
+ },
+ "Nutlope_hallmark/skills/hallmark/scripts/fixtures/tailwind-fail/Hero.tsx": {
+  "bytes": 1290
+ }
+}
